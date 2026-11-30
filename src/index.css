@@ -216,6 +216,10 @@ a {
   --brand-fill: var(--color-accent);
 }
 
+.link-card-review {
+  --brand-fill: var(--color-accent);
+}
+
 .icon-box {
   position: relative;
   z-index: 1;

@@ -47,7 +47,7 @@ export default function App() {
           <div className="link-list">
             <Card
               href={reviewGeneratorUrl}
-              brand="review"
+              brand="google"
               title="Smart Review"
               subtitle="Generate a personalised review in seconds"
             />

@@ -7,7 +7,7 @@ export const BUSINESS_CONFIG = {
   // --- Business Identity ---
   businessName: "Vibha Smart Stone",
   businessCategory: "Stone & Tiles", // Restaurant, Cafe, Hotel, Salon, etc.
-  businessLogo: "/logos/vibha-logo.webp", // Path to logo (relative to index.html)
+  businessLogo: "/logos/Untitled%20design%20(5).png", // Path to logo (relative to index.html)
 
   // --- Google Review Integration ---
   // Get your Google Review URL from: https://developers.google.com/places/web-service/place-id

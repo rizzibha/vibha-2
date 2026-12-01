@@ -48,14 +48,14 @@ export default function App() {
             <Card
               href={reviewGeneratorUrl}
               brand="review"
-              title="Leave a Review"
-              subtitle="Share your experience with us"
+              title="Smart Review"
+              subtitle="Generate a personalised review in seconds"
             />
             <Card
               href={googleReviewUrl}
               brand="google"
-              title="Leave a Google review"
-              subtitle="Tell us what you think"
+              title="Write a Google Review"
+              subtitle="Share your experience directly on Google"
             />
             <Card
               href={instagramUrl}

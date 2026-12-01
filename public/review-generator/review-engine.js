@@ -33,24 +33,24 @@ export class ReviewEngine {
       positive: {
         openings: [
           "I had an {{tags}} experience at {{business}}!",
-          "Absolutely loved my visit to {{business}} — the {{tags}} was incredible.",
+          "Absolutely loved my visit to {{business}} — the {{tags}} was exceptional.",
           "{{business}} exceeded all my expectations, especially the {{tags}}.",
-          "What a fantastic find! {{business}} delivers amazing {{tags}}.",
+          "What a fantastic find! {{business}} delivers outstanding {{tags}}.",
           "I can't recommend {{business}} enough — the {{tags}} alone is worth the visit."
         ],
         middles: [
-          "The {{tags}} really stands out and shows how much care goes into everything.",
+          "The {{tags}} really stands out and shows how much care goes into every slab.",
           "Every detail of the {{tags}} was perfectly executed.",
-          "You can taste the passion in the {{tags}} — it's that good.",
-          "The {{tags}} is exactly what you hope for but rarely find.",
+          "You can see the craftsmanship in the {{tags}} — it's that good.",
+          "The {{tags}} is exactly what you hope for but rarely find in stone.",
           "Rarely do you see {{tags}} done this well. Consistently impressive."
         ],
         closings: [
-          "Will definitely be back for more!",
-          "Already planning my next visit.",
-          "This is now my go-to spot in town.",
-          "Don't hesitate — just go!",
-          "10/10, would recommend to anyone."
+          "Will definitely return for future projects!",
+          "Already planning my next order.",
+          "This is now my go-to stone supplier.",
+          "Don't hesitate — just visit!",
+          "10/10, would recommend to any builder or designer."
         ]
       },
 
@@ -67,15 +67,15 @@ export class ReviewEngine {
           "The {{tags}} is well above average and clearly a priority for them.",
           "Appreciated the attention to detail in the {{tags}}.",
           "The {{tags}} shows they really care about the customer experience.",
-          "Quality {{tags}} like this is hard to come by.",
+          "Quality {{tags}} like this is hard to come by in the stone industry.",
           "Everything about the {{tags}} was well thought out."
         ],
         closings: [
           "Highly recommended!",
-          "Will be returning soon.",
-          "Definitely worth a visit.",
-          "Great job, keep it up!",
-          "One of the better places I've tried recently."
+          "Will be returning for my next project.",
+          "Definitely worth a visit to their showroom.",
+          "Great job, keep up the standards!",
+          "One of the better stone suppliers I've worked with."
         ]
       },
 
@@ -92,15 +92,15 @@ export class ReviewEngine {
           "The {{tags}} meets expectations but doesn't particularly stand out.",
           "Nothing remarkable about the {{tags}}, but it gets the job done.",
           "The {{tags}} is what you'd expect for the price point.",
-          "Service was fine, {{tags}} was standard.",
+          "Service was fine, {{tags}} was standard for the industry.",
           "Everything was adequate — the {{tags}} included."
         ],
         closings: [
           "It's an okay option if you're in the area.",
-          "Would visit again if convenient.",
+          "Would visit again if convenient for stone needs.",
           "Not bad, not amazing — just average.",
           "Fair experience overall.",
-          "Meets basic expectations."
+          "Meets basic expectations for stone selection."
         ]
       },
 
@@ -114,7 +114,7 @@ export class ReviewEngine {
           "My experience at {{business}} was below average, particularly the {{tags}}."
         ],
         middles: [
-          "The {{tags}} lacked the quality I'd expect from a place like this.",
+          "The {{tags}} lacked the quality I'd expect from a stone showroom.",
           "There's definite room for improvement in the {{tags}}.",
           "The {{tags}} felt rushed and not well thought out.",
           "For the price, the {{tags}} should be much better.",
@@ -122,10 +122,10 @@ export class ReviewEngine {
         ],
         closings: [
           "Hoping they improve because the potential is there.",
-          "Might give it another chance if things change.",
-          "There are better options nearby.",
+          "Might give them another chance if things change.",
+          "There are better stone suppliers nearby.",
           "Needs work in several areas.",
-          "Would hesitate to recommend in current state."
+          "Would hesitate to recommend for major projects."
         ]
       },
 
@@ -147,10 +147,10 @@ export class ReviewEngine {
         ],
         closings: [
           "Won't be returning.",
-          "Save your money and go elsewhere.",
+          "Save your budget and go elsewhere.",
           "Really hope they address these issues.",
           "Avoid unless significant changes are made.",
-          "Disappointing on every level."
+          "Disappointing on every level for a stone purchase."
         ]
       }
     };
